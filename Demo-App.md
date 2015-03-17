@@ -8,7 +8,8 @@ Not everything is there yet - most notably all the pickers are missing - but I h
 
 ## Connect IQ Store Description
 
-This app is... not really an app you can use for anything... but rather an app that is used to show all the different options/value in the Connect IQ SDK. Currently
+This app is... not really an app you can use for anything... but rather an app that is used to show all the different options/value in the Connect IQ SDK. Currently it supports
+
 - all colours
 - all fonts
 - all slide actions
@@ -16,9 +17,11 @@ This app is... not really an app you can use for anything... but rather an app t
 - all tones
 - some vibration profiles
 
-The user is typically the developer that want to see how a particular feature looks on the device before using it in a proper application.
+The user is typically the developer that want to see how a particular feature looks/feels like on the device before using it in a proper application.
 
 The application is by no means finished. Hopefully it will be extended with the missing parts, such as pickers, animation, swipe actions, and probably more...
+
+Feel free to add to the application and push back the changes or alternatively mail me directly on tonny.madsen@blackdogit.com
 
 ## Users
 
